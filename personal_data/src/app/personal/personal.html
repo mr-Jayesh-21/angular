@@ -1,0 +1,16 @@
+<!-- <p>personal works!</p> -->
+<div>
+<input type="text" placeholder="Enter your name" #nameval>
+<br><br>
+<input type="email" placeholder="Enter your email" #emailval>
+<br><br>
+<input type="text" placeholder="Enter your phone number" #phoneval>
+<br><br>
+<button (click) ="click(nameval.value,emailval.value,phoneval.value)" >show data</button>
+<br>
+</div>
+<div>
+    name:{{name}} <br><br>
+    email:{{email}} <br><br>
+    phone:{{phone}}
+</div>

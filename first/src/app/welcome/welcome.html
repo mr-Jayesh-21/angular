@@ -1,0 +1,10 @@
+<p>welcome works!</p>
+<button (click)="button()">Click me</button>
+<input type="number" #a>
+<input type="number" #b>
+
+
+
+<button (click)=" addition = add(+a.value, +b.value)">Add</button>
+
+Result:{{addition}}
