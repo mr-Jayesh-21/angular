@@ -1,13 +1,15 @@
 <!-- <div> current count :{{counter}}<div> -->
 <div>
     <div>
-        increment <br>
-        <button (click)="counter=increment(counter)">increment</button>
+        <button (click)="counter=increment(counter)">increment</button>   
     </div>
+    <br>
     <div>
-        decrement<br>
         <button (click)="counter=decrement(counter)">decrement</button>
-    
+    </div>
+    <br>
+    <div>
+        <button (click)="counter=reset(counter)">reset</button>
     </div>
 </div>
 

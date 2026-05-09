@@ -13,8 +13,9 @@ export class Counter {
       no++
       return no;
     }else{
-      alert("limit reach");
-    }    
+      alert("limit reach to 10 ");
+    }  
+    return no;  
   }
   decrement(no:number){
     if(no>0){
@@ -22,8 +23,10 @@ export class Counter {
       return no;
     }else{
       alert("no can not be less than 0");
-
     }
+    return no;
   }
-
+  reset(no:number){
+    return no=0;
+  }
 }
